@@ -1,0 +1,27 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.DS_Store
+*.local
+.env
+.env.*
+!.env.example
+server/printer
+
+# Local recordings, review evidence, logs and runtime settings stay on this machine.
+artifacts/
+*.log
+server/data/
+coverage/
+*.tsbuildinfo
+
+# Personal application materials and historical reports reference local evidence.
+docs/proposal*.md
+docs/douyin-proposal*.md
+docs/*verification.md
+.env
+.env.*
+!.env.example
+backend/bin/
+*.log
